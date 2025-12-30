@@ -1,0 +1,53 @@
+GLOBAL_DELAY = 20
+
+PHONE_MENU_DELAY = 0.5  
+
+CALL_COMPLETION_DELAY = 6.0  
+
+MENU_NAVIGATION_DELAY = 0.1  
+
+HOTKEY_DEBOUNCE_TIME = 0.2  
+
+RGB_ANIMATION_INTERVAL = 100  
+
+CROSSHAIR_POLL_INTERVAL = 100  
+
+SETTINGS_SAVE_DEBOUNCE = 0.5  
+
+CROSSHAIR_DOT_RADIUS = 2
+CROSSHAIR_LINE_LENGTH = 10
+CROSSHAIR_LINE_THICKNESS = 2
+
+FIELD_STYLESHEET = """
+QToolTip {
+    background-color: white;
+    color: black;
+    border: none;
+}
+
+QLineEdit {
+    color: rgb(255, 255, 255);
+    background-color: rgba(255, 255, 255, 0);
+    border: none;
+}
+"""
+
+GTA_PROCESS_NAME = "GTA5.exe"
+GTA_WINDOW_TITLES = ["Grand Theft Auto V", "GTA"]
+
+FIREWALL_RULE_NAME = "Block GTA5 Internet"
+
+DEFAULT_LESTER_UP_COUNT = 2
+DEFAULT_MORS_UP_COUNT = 4
+DEFAULT_MECHANIC_UP_COUNT = 1
+
+LOG_LEVEL_DEBUG = "DEBUG"
+LOG_LEVEL_INFO = "INFO"
+LOG_LEVEL_WARNING = "WARNING"
+LOG_LEVEL_ERROR = "ERROR"
+
+LOG_MAX_BYTES = 10 * 1024 * 1024  
+
+LOG_BACKUP_COUNT = 7  
+
+LOG_FORMAT = "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
